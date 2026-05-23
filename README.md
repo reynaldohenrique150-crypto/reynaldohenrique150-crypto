@@ -1,3 +1,5 @@
+!(https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F2FE&width=500&lines=Estudante+de+Engenharia;T%C3%A9cnico+de+Enfermagem+UTI;Dev+em+Constante+Evolu%C3%A7%C3%A3o)
+
 # Olá, eu sou o Reynaldo Henrique! 👋
 
 Seja bem-vindo ao meu perfil do GitHub! Sou um profissional com sólida trajetória na área da saúde que escolheu expandir os horizontes através da tecnologia. Atualmente, sou estudante de **Engenharia da Computação** e estou em transição de carreira, focando meus estudos no desenvolvimento de software.
