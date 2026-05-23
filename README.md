@@ -1,4 +1,4 @@
-(https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F2FE&width=500&lines=Estudante+de+Engenharia;T%C3%A9cnico+de+Enfermagem+UTI;Dev+em+Constante+Evolu%C3%A7%C3%A3o)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F2FE&width=500&lines=Estudante+de+Engenharia;Técnico+de+Enfermagem+com+UTI;Dev+em+Constante+Evolução)
 
 # Olá, eu sou o Reynaldo Henrique! 👋
 
